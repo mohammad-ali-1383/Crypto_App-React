@@ -1,4 +1,8 @@
-import { RotatingLines } from "react-loader-spinner";
+//for raect19
+import { ClipLoader } from "react-spinners";
+
+// for react18
+// import { RotatingLines } from "react-loader-spinner";
 import { marketChart } from "../../services/cryptoApi";
 
 import chartUp from "../../assets/chart-up.svg";
@@ -11,8 +15,11 @@ function TabelCoin({ coins, isLoading, setChart }) {
   return (
     <div className={styles.container}>
       {isLoading ? (
-        <RotatingLines />
+        //for raect19
+        <ClipLoader size={50} color="#3874ff" />
       ) : (
+        // for react18
+        // <RotatingLines />
         <table className={styles.table}>
           <thead>
             <tr>

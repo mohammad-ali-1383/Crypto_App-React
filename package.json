@@ -12,7 +12,6 @@
   "dependencies": {
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "react-loader-spinner": "^6.1.6",
     "react-spinners": "^0.17.0",
     "recharts": "^3.1.2"
   },

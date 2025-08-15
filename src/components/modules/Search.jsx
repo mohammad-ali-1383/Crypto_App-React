@@ -1,5 +1,9 @@
 import { useEffect, useState } from "react";
-import { RotatingLines } from "react-loader-spinner";
+//for raect19
+import { ClipLoader } from "react-spinners";
+
+// for react18
+// import { RotatingLines } from "react-loader-spinner";
 
 import { searchCoin } from "../../services/cryptoApi";
 
@@ -63,12 +67,15 @@ function Search({ currency, setCurrency }) {
       {(!!coins.length || isLoading) && (
         <div className={styles.searchResult}>
           {isLoading && (
-            <RotatingLines
-              width="50px"
-              height="50px"
-              strokeWidth="2"
-              strokeColor="#3874ff"
-            />
+            //for raect19
+            <ClipLoader size={50} color="#3874ff" />
+            // for react18
+            // <RotatingLines
+            //   width="50px"
+            //   height="50px"
+            //   strokeWidth="2"
+            //   strokeColor="#3874ff"
+            // />
           )}
           <ul>
             {coins.map((coin) => (
